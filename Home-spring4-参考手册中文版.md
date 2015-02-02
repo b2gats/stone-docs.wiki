@@ -1,4 +1,4 @@
-spring 参考手册
+spring 参考手册中文版
 spring 4.0.5发布版参考手册
 
 
@@ -8,9 +8,6 @@ Rod Johnson , Juergen Hoeller , Keith Donald , Colin Sampaleanu , Rob Harrop , T
 
 Copyright © 2004-2014
 Copies of this document may be made for your own use and for distribution to others, provided that you do not charge any fee for such copies and further provided that each copy contains this Copyright Notice, whether distributed in print or electronically.
-
-spring 参考手册
-spring 4.0.5发布版参考手册
 
 ## 4. IoC容器
 ### 4.1 springIOC容器和beans简介
