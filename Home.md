@@ -1,6 +1,8 @@
-Spring Framework Reference Documentation
+spring 参考手册
+spring 4.0.5发布版参考手册
 
-Authors
+
+作者
 Rod Johnson , Juergen Hoeller , Keith Donald , Colin Sampaleanu , Rob Harrop , Thomas Risberg , Alef Arendsen , Darren Davison , Dmitriy Kopylenko , Mark Pollack , Thierry Templier , Erwin Vervaet , Portia Tung , Ben Hale , Adrian Colyer , John Lewis , Costin Leau , Mark Fisher , Sam Brannen , Ramnivas Laddad , Arjen Poutsma , Chris Beams , Tareq Abedrabbo , Andy Clement , Dave Syer , Oliver Gierke , Rossen Stoyanchev , Phillip Webb , Rob Winch , Brian Clozel , Stephane Nicoll , Sebastien Deleuze
 4.0.5.RELEASE
 
@@ -8,10 +10,10 @@ Copyright © 2004-2014
 Copies of this document may be made for your own use and for distribution to others, provided that you do not charge any fee for such copies and further provided that each copy contains this Copyright Notice, whether distributed in print or electronically.
 
 Table of Contents
-
-I. Overview of Spring Framework
-1. Getting Started With Spring
-2. Introduction to Spring Framework
+***
+#  I.Overview of Spring Framework
+##  1. Get## ting Started With Spring
+##  2. Introduction to Spring Framework
 2.1. Dependency Injection and Inversion of Control
 2.2. Modules
 2.2.1. Core Container
@@ -31,8 +33,8 @@ Distribution Zip Files
 Not Using Commons Logging
 Using SLF4J
 Using Log4J
-II. What’s New in Spring Framework 4.x
-3. New Features and Enhancements in Spring Framework 4.0
+#  II. What’s New in Spring Framework 4.x
+##  3. New Features and Enhancements in Spring Framework 4.0
 3.1. Improved Getting Started Experience
 3.2. Removed Deprecated Packages and Methods
 3.3. Java 8 (as well as 6 and 7)
@@ -42,8 +44,8 @@ II. What’s New in Spring Framework 4.x
 3.7. General Web Improvements
 3.8. WebSocket, SockJS, and STOMP Messaging
 3.9. Testing Improvements
-III. Core Technologies
-4. The IoC container
+#  III. Core Technologies
+##  4. The IoC container
 4.1. Introduction to the Spring IoC container and beans
 4.2. Container overview
 4.2.1. Configuration metadata
@@ -167,7 +169,7 @@ Combining Java and XML configuration
 4.17. The BeanFactory
 4.17.1. BeanFactory or ApplicationContext?
 4.17.2. Glue code and the evil singleton
-5. Resources
+##  5. Resources
 5.1. Introduction
 5.2. The Resource interface
 5.3. Built-in Resource implementations
@@ -188,7 +190,7 @@ Ant-style Patterns
 The Classpath*: portability classpath*: prefix
 Other notes relating to wildcards
 5.7.3. FileSystemResource caveats
-6. Validation, Data Binding, and Type Conversion
+##  6. Validation, Data Binding, and Type Conversion
 6.1. Introduction
 6.2. Validation using Spring’s Validator interface
 6.3. Resolving codes to error messages
@@ -224,7 +226,7 @@ Additional Configuration Options
 Triggering @Controller Input Validation
 Configuring a Validator for use by Spring MVC
 Configuring a JSR-303/JSR-349 Validator for use by Spring MVC
-7. Spring Expression Language (SpEL)
+##  7. Spring Expression Language (SpEL)
 7.1. Introduction
 7.2. Feature Overview
 7.3. Expression Evaluation using Spring’s Expression Interface
@@ -257,7 +259,7 @@ The #this and #root variables
 7.5.17. Collection Projection
 7.5.18. Expression templating
 7.6. Classes used in the examples
-8. Aspect Oriented Programming with Spring
+##  8. Aspect Oriented Programming with Spring
 8.1. Introduction
 8.1.1. AOP concepts
 8.1.2. Spring AOP capabilities and goals
@@ -320,7 +322,7 @@ Required libraries (JARS)
 Spring configuration
 Environment-specific configuration
 8.9. Further Resources
-9. Spring AOP APIs
+##  9. Spring AOP APIs
 9.1. Introduction
 9.2. Pointcut API in Spring
 9.2.1. Concepts
@@ -363,7 +365,7 @@ AbstractAdvisorAutoProxyCreator
 9.10.4. ThreadLocal target sources
 9.11. Defining new Advice types
 9.12. Further resources
-10. Testing
+##  10. Testing
 10.1. Introduction to Spring Testing
 10.2. Unit Testing
 10.2.1. Mock Objects
@@ -399,8 +401,8 @@ Server-Side Tests
 Client-Side REST Tests
 10.3.7. PetClinic Example
 10.4. Further Resources
-IV. Data Access
-11. Transaction Management
+#  IV. Data Access
+##  11. Transaction Management
 11.1. Introduction to Spring Framework transaction management
 11.2. Advantages of the Spring Framework’s transaction support model
 11.2.1. Global transactions
@@ -438,11 +440,11 @@ Specifying transaction settings
 11.9. Solutions to common problems
 11.9.1. Use of the wrong transaction manager for a specific DataSource
 11.10. Further Resources
-12. DAO support
+##  12. DAO support
 12.1. Introduction
 12.2. Consistent exception hierarchy
 12.3. Annotations used for configuring DAO or Repository classes
-13. Data access with JDBC
+##  13. Data access with JDBC
 13.1. Introduction to Spring Framework JDBC
 13.1.1. Choosing an approach for JDBC database access
 13.1.2. Package hierarchy
@@ -502,7 +504,7 @@ JdbcTemplate best practices
 13.9. Initializing a DataSource
 13.9.1. Initializing a database instance using Spring XML
 Initialization of Other Components that Depend on the Database
-14. Object Relational Mapping (ORM) Data Access
+##  14. Object Relational Mapping (ORM) Data Access
 14.1. Introduction to ORM with Spring
 14.2. General ORM integration considerations
 14.2.1. Resource and transaction management
@@ -529,7 +531,7 @@ Dealing with multiple persistence units
 14.5.2. Implementing DAOs based on plain JPA
 14.5.3. Transaction Management
 14.5.4. JpaDialect
-15. Marshalling XML using O/X Mappers
+##  15. Marshalling XML using O/X Mappers
 15.1. Introduction
 15.1.1. Ease of configuration
 15.1.2. Consistent Interfaces
@@ -556,7 +558,7 @@ XML Schema-based Configuration
 15.9. XStream
 15.9.1. XStreamMarshaller
 V. The Web
-16. Web MVC framework
+##  16. Web MVC framework
 16.1. Introduction to Spring Web MVC framework
 16.1.1. Features of Spring Web MVC
 16.1.2. Pluggability of other MVC implementations
@@ -654,7 +656,7 @@ The forward: prefix
 16.16.9. More Spring Web MVC Resources
 16.16.10. Advanced Customizations with MVC Java Config
 16.16.11. Advanced Customizations with the MVC Namespace
-17. View technologies
+##  17. View technologies
 17.1. Introduction
 17.2. JSP & JSTL
 17.2.1. View resolvers
@@ -725,7 +727,7 @@ Configuring Sub-Report Data Sources
 17.8. Feed Views
 17.9. XML Marshalling View
 17.10. JSON Mapping View
-18. Integrating with other web frameworks
+##  18. Integrating with other web frameworks
 18.1. Introduction
 18.2. Common configuration
 18.3. JavaServer Faces 1.2
@@ -734,7 +736,7 @@ Configuring Sub-Report Data Sources
 18.4. Apache Struts 2.x
 18.5. Tapestry 5.x
 18.6. Further Resources
-19. Portlet MVC Framework
+##  19. Portlet MVC Framework
 19.1. Introduction
 19.1.1. Controllers - The C in MVC
 19.1.2. Views - The V in MVC
@@ -770,7 +772,7 @@ Configuring Sub-Report Data Sources
 Customizing data binding with @InitBinder
 Configuring a custom WebBindingInitializer
 19.10. Portlet application deployment
-20. WebSocket Support
+##  20. WebSocket Support
 20.1. Introduction
 20.1.1. WebSocket Fallback Options
 20.1.2. A Messaging Architecture
@@ -803,8 +805,8 @@ Configuring a custom WebBindingInitializer
 20.4.11. ApplicationContext Events
 20.4.12. Configuration and Performance
 20.4.13. Testing Annotated Controller Methods
-VI. Integration
-21. Remoting and web services using Spring
+#  VI. Integration
+##  21. Remoting and web services using Spring
 21.1. Introduction
 21.2. Exposing services using RMI
 21.2.1. Exporting the service using the RmiServiceExporter
@@ -842,7 +844,7 @@ MappingJackson2HttpMessageConverter (or MappingJacksonHttpMessageConverter with 
 SourceHttpMessageConverter
 BufferedImageHttpMessageConverter
 21.10.3. Async RestTemplate
-22. Enterprise JavaBeans (EJB) integration
+##  22. Enterprise JavaBeans (EJB) integration
 22.1. Introduction
 22.2. Accessing EJBs
 22.2.1. Concepts
@@ -851,7 +853,7 @@ BufferedImageHttpMessageConverter
 22.2.4. Accessing EJB 2.x SLSBs versus EJB 3 SLSBs
 22.3. Using Spring’s EJB implementation support classes
 22.3.1. EJB 3 injection interceptor
-23. JMS (Java Message Service)
+##  23. JMS (Java Message Service)
 23.1. Introduction
 23.2. Using Spring JMS
 23.2.1. JmsTemplate
@@ -875,7 +877,7 @@ DefaultMessageListenerContainer
 23.4.5. Processing messages within transactions
 23.5. Support for JCA Message Endpoints
 23.6. JMS Namespace Support
-24. JMX
+##  24. JMX
 24.1. Introduction
 24.2. Exporting your beans to JMX
 24.2.1. Creating an MBeanServer
@@ -903,7 +905,7 @@ DefaultMessageListenerContainer
 24.7.1. Registering Listeners for Notifications
 24.7.2. Publishing Notifications
 24.8. Further Resources
-25. JCA CCI
+##  25. JCA CCI
 25.1. Introduction
 25.2. Configuring CCI
 25.2.1. Connector configuration
@@ -926,7 +928,7 @@ DefaultMessageListenerContainer
 25.4.5. Example for MappingRecordOperation usage
 25.4.6. Example for MappingCommAreaOperation usage
 25.5. Transactions
-26. Email
+##  26. Email
 26.1. Introduction
 26.2. Usage
 26.2.1. Basic MailSender and SimpleMailMessage usage
@@ -937,7 +939,7 @@ Attachments
 Inline resources
 26.3.2. Creating email content using a templating library
 A Velocity-based example
-27. Task Execution and Scheduling
+##  27. Task Execution and Scheduling
 27.1. Introduction
 27.2. The Spring TaskExecutor abstraction
 27.2.1. TaskExecutor types
@@ -959,7 +961,7 @@ A Velocity-based example
 27.6.1. Using the JobDetailBean
 27.6.2. Using the MethodInvokingJobDetailFactoryBean
 27.6.3. Wiring up jobs using triggers and the SchedulerFactoryBean
-28. Dynamic language support
+##  28. Dynamic language support
 28.1. Introduction
 28.2. A first example
 28.3. Defining beans that are backed by dynamic languages
@@ -979,7 +981,7 @@ Customizing Groovy objects via a callback
 28.5.1. AOP - advising scripted beans
 28.5.2. Scoping
 28.6. Further Resources
-29. Cache Abstraction
+##  29. Cache Abstraction
 29.1. Introduction
 29.2. Understanding the cache abstraction
 29.3. Declarative annotation-based caching
@@ -1001,9 +1003,9 @@ Available caching SpEL evaluation context
 29.5.4. Dealing with caches without a backing store
 29.6. Plugging-in different back-end caches
 29.7. How can I set the TTL/TTI/Eviction policy/XXX feature?
-VII. Appendices
-30. Migrating to Spring Framework 4.0
-31. Classic Spring Usage
+#  VII. Appendices
+##  30. Migrating to Spring Framework 4.0
+##  31. Classic Spring Usage
 31.1. Classic ORM usage
 31.1.1. Hibernate
 the HibernateTemplate
@@ -1018,7 +1020,7 @@ JpaTemplate and JpaDaoSupport
 31.3.2. Asynchronous Message Reception
 31.3.3. Connections
 31.3.4. Transaction Management
-32. Classic Spring AOP Usage
+##  32. Classic Spring AOP Usage
 32.1. Pointcut API in Spring
 32.1.1. Concepts
 32.1.2. Operations on pointcuts
@@ -1060,7 +1062,7 @@ AbstractAdvisorAutoProxyCreator
 32.9.4. ThreadLocal target sources
 32.10. Defining new Advice types
 32.11. Further resources
-33. XML Schema-based configuration
+##  33. XML Schema-based configuration
 33.1. Introduction
 33.2. XML Schema-based configuration
 33.2.1. Referencing the schemas
@@ -1094,7 +1096,7 @@ AbstractAdvisorAutoProxyCreator
 33.2.10. the jdbc schema
 33.2.11. the cache schema
 33.2.12. the beans schema
-34. Extensible XML authoring
+##  34. Extensible XML authoring
 34.1. Introduction
 34.2. Authoring the schema
 34.3. Coding a NamespaceHandler
@@ -1107,7 +1109,7 @@ AbstractAdvisorAutoProxyCreator
 34.7.1. Nesting custom tags within custom tags
 34.7.2. Custom attributes on normal elements
 34.8. Further Resources
-35. spring.tld
+##  35. spring.tld
 35.1. Introduction
 35.2. the bind tag
 35.3. the escapeBody tag
@@ -1119,7 +1121,7 @@ AbstractAdvisorAutoProxyCreator
 35.9. the transform tag
 35.10. the url tag
 35.11. the eval tag
-36. spring-form.tld
+##  36. spring-form.tld
 36.1. Introduction
 36.2. the checkbox tag
 36.3. the checkboxes tag
